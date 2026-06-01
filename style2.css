@@ -1,0 +1,59 @@
+/* Basic page setup */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:'Courier New', Courier, monospace;
+    color: rgb(255, 0, 195);  
+  margin: 1rem;
+  background: rgb(0, 0, 0);
+  font-size: 8pt;
+}
+
+
+/* The pinboard grid */
+
+.pinboard {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  height: 75%;
+  width: 75%;
+  gap: 1.5rem;
+  margin-top: 1vh;
+}
+
+.pin {
+  border: 3px solid rgb(255, 0, 195);
+  cursor:crosshair;
+  margin: 0;
+}
+
+.pin img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: grid;
+}
+
+
+/* By default: show images, hide descriptions */
+
+.pin figcaption {
+  display: none;
+}
+
+/* When the pin has the class "text-mode",
+   swap them: hide images, show descriptions */
+
+.pin.text-mode figcaption {
+  display: block;
+  background: rgb(168, 255, 38);
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.pin.text-mode img {
+  display: none;
+}

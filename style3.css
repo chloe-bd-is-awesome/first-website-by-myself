@@ -1,0 +1,40 @@
+/* Basic page setup */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+  color: rgb(255, 0, 195);
+  margin: 1rem;
+  background: rgb(0, 0, 0);
+  font-size: 12pt;
+}
+
+/* The pinboard grid */
+
+.pinboard {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  height: 10vh;
+  width: 10vh;
+  gap: 1.5rem;
+  margin-top: 0vh;
+}
+
+.pin {
+  /* border: 3px solid rgb(255, 0, 195); */
+  cursor: crosshair;
+  margin: 1rem;
+}
+
+.pin img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  display: grid;
+}
+
+.pin.single img {
+}
