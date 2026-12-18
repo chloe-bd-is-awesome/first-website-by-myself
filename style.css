@@ -1,59 +1,74 @@
 /* Basic page setup */
-
 * {
   box-sizing: border-box;
 }
 
-body {
-  font-family:'Courier New', Courier, monospace;
-    color: rgb(255, 0, 195);  
-  margin: 1rem;
-  background: rgb(0, 0, 0);
-  font-size: 12pt;
+header {
+  position: fixed;
+  width: 100vw;
+  height: auto;
+  margin-top: 0%;
+  cursor: url("images/cursor.cur"), crosshair;
 }
 
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  height: fit-content;
+  margin: 0%;
+  margin-left: 1%;
+  letter-spacing: 1px;
+  vertical-align: text-bottom;
+  font-size: 2vh;
+}
 
-/* The pinboard grid */
+h2 {
+  font-family: "Times New Roman", Times, serif;
+  height: 2vh;
+  margin: 0%;
+  margin-left: 1%;
+  letter-spacing: 1px;
+  vertical-align: text-bottom;
+  font-size: 1.5vh;
+}
+
+body {
+  background-color: rgb(210, 250, 216);
+  margin: 0;
+  font-size: 16px;
+  height: 100vh;
+  cursor: url("images/cursor.cur"), crosshair;
+  font-family: "Courier New", Courier, monospace;
+}
+
+a {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0rem;
+  font-size: 2vh;
+  cursor: url("images/cursor\ \(1\).cur"), pointer;
+}
+
+img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  margin: auto;
+}
+
+p {
+  text-align: center;
+}
+
+.text-swap:hover .default-text {
+  font-style: italic;
+}
 
 .pinboard {
+  justify-content: space-around;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  height: 10vh;
-  width: 10vh;
-  gap: 1.5rem;
-  margin-top: 0vh;
-}
-
-.pin {
-  border: 3px solid rgb(255, 0, 195);
-  cursor:crosshair;
-  margin: 0;
-}
-
-.pin img {
-  display: none;
-}
-
-
-/* By default: show images, hide descriptions */
-
-.pin figcaption {
-  display: block;
-  background: rgb(168, 255, 38);
-  padding: 1.5rem;
-  height: 100%;
-}
-
-/* When the pin has the class "text-mode",
-   swap them: hide images, show descriptions */
-
-.pin.text-mode figcaption {
-  display: none;
-}
-
-.pin.text-mode img {
-  width: 15vh;
-  height: 20vh;
-  object-fit: cover;
-  display: grid;
+  grid-template-columns: repeat(4, 10vw);
+  height: max-content;
+  width: max-content;
+  justify-self: center;
+  vertical-align: text-bottom;
 }

@@ -1,0 +1,124 @@
+/* Basic page setup */
+* {
+  box-sizing: border-box;
+}
+
+header {
+  position: fixed;
+  width: 100vw;
+  height: auto;
+  margin: 0%;
+  cursor: url("images/cursor.cur"), crosshair;
+}
+
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  height: fit-content;
+  margin: 0%;
+  margin-left: 1%;
+  letter-spacing: 1px;
+  vertical-align: text-bottom;
+  font-size: 2vh;
+}
+
+h2 {
+  font-family: "Times New Roman", Times, serif;
+  height: 2vh;
+  margin: 0%;
+  margin-left: 1%;
+  letter-spacing: 1px;
+  vertical-align: text-bottom;
+  font-size: 1.5vh;
+}
+
+body {
+  background-color: rgb(210, 250, 216);
+  margin: 0;
+  font-size: 16px;
+  height: 100vh;
+  cursor: url("images/cursor.cur"), crosshair;
+}
+
+a {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0rem;
+  font-size: 2vh;
+  cursor: url("images/cursor\ \(1\).cur"), pointer;
+}
+
+img {
+  width: fit-content;
+  height: 50vh;
+  margin: 1%;
+}
+
+p {
+  text-align: center;
+}
+
+.text-swap:hover .default-text {
+  font-style: italic;
+}
+
+.text-swap:hover .default-text {
+  filter: none;
+}
+
+.pinboard {
+  justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(4, 10vw);
+  height: max-content;
+  width: max-content;
+  justify-self: center;
+  vertical-align: text-bottom;
+}
+
+.card {
+  display: inline-block;
+  /* filter: invert(15%) sepia(90%) saturate(100%); */
+}
+
+div.scrollmenu {
+  width: 100%;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  white-space: nowrap;
+
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+
+  &::-webkit-scrollbar {
+    height: 12px; /* it's a horizontal scrollbar here */
+  }
+  &::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 6px;
+  }
+}
+
+.paperclip {
+  z-index: 10;
+  height: 20px;
+  top: 5%;
+  width: 20vw;
+  animation: moveX 15s linear infinite;
+  position: fixed;
+  left: 0;
+  object-fit: cover;
+}
+
+@keyframes moveX {
+  to {
+    transform: translateX(500%);
+  }
+}
+
+.home {
+  z-index: 20;
+  top: 10%;
+  font-size: 2vh;
+  right: 0px;
+}
