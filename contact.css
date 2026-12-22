@@ -70,7 +70,7 @@ img {
 
   .pinboard {
     display: grid;
-    grid-template-columns: repeat(4, 10fr);
+    grid-template-columns: repeat(4, 1fr);
     justify-content: space-around;
     height: max-content;
     width: 100vw;
