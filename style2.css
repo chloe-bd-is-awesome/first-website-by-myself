@@ -85,6 +85,16 @@ video {
   object-fit: cover;
 }
 
+.pinboard {
+  justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(4, 10fr);
+  height: max-content;
+  width: max-content;
+  justify-self: center;
+  vertical-align: text-bottom;
+}
+
 .pinboard2 {
   justify-content: space-around;
   display: grid;

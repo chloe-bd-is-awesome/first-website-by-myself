@@ -59,11 +59,15 @@ video {
 
 @media screen and (max-width: 600px) {
   img {
-    height: 50vw;
+    width: auto;
+    height: 20vh;
+    margin: 0.5%;
   }
 
   video {
+    width: auto;
     height: 20vh;
+    margin: 0.5%;
   }
 }
 
