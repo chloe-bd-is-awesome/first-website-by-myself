@@ -87,7 +87,7 @@ video {
 
 .pinboard {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, 10fr);
   gap: 1rem;
   width: 100%;
   padding: 0 1rem;
