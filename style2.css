@@ -175,6 +175,15 @@ video {
     display: flex;
   }
 
+  .pinboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-around;
+    height: max-content;
+    width: 100vw;
+    justify-self: center;
+  }
+
   .lod {
     height: 50vw;
     width: auto;
@@ -229,13 +238,24 @@ video {
     display: flex;
   }
 
-  .pinboard {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    justify-content: space-around;
-    height: max-content;
+  div.scrollmenu {
     width: 100vw;
-    justify-self: center;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: nowrap;
+
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+
+    &::-webkit-scrollbar {
+      height: 12px; /* it's a horizontal scrollbar here */
+    }
+    &::-webkit-scrollbar-track {
+      background: var(--scrollbar-track);
+    }
+    &::-webkit-scrollbar-thumb {
+      background: var(--scrollbar-thumb);
+      border-radius: 6px;
+    }
   }
 }
 
