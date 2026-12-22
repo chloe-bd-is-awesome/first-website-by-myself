@@ -64,14 +64,17 @@ img {
 @media screen and (max-width: 600px) {
   img {
     width: 90vw;
+    height: auto;
+    display: flex;
   }
 
   .pinboard {
     display: grid;
-    grid-template-columns: repeat(4, 10vw);
+    grid-template-columns: repeat(4, 10fr);
     justify-content: space-around;
     height: max-content;
     width: max-content;
+    justify-self: center;
   }
 }
 
@@ -87,7 +90,7 @@ img {
 .pinboard {
   justify-content: space-around;
   display: grid;
-  grid-template-columns: repeat(4, 10vw);
+  grid-template-columns: repeat(4, 10fr);
   height: max-content;
   width: max-content;
   justify-self: center;
@@ -132,10 +135,10 @@ ANIMATION PAPERCLIP*/
 
 .paperclip {
   z-index: 10;
-  height: 20px;
+  height: auto;
   top: 5%;
-  width: 20vw;
-  animation: moveX 20s linear infinite;
+  width: 50vw;
+  animation: moveX 30s linear infinite;
   position: fixed;
   left: 0;
   object-fit: cover;

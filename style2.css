@@ -74,14 +74,15 @@ video {
   filter: none;
 }
 
-.pinboard {
-  justify-content: space-around;
-  display: grid;
-  grid-template-columns: repeat(3, 10vw);
-  height: max-content;
-  width: max-content;
-  justify-self: center;
-  vertical-align: text-bottom;
+.paperclip {
+  z-index: 10;
+  height: auto;
+  top: 5%;
+  width: 50vw;
+  animation: moveX 30s linear infinite;
+  position: fixed;
+  left: 0;
+  object-fit: cover;
 }
 
 .pinboard2 {
@@ -160,50 +161,71 @@ video {
 @media screen and (max-width: 600px) {
   img {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .lod {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .dol {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .new {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .kova {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .id {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .id2 {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .depop {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .lbvid {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .map {
     height: 50vw;
+    width: auto;
+    display: flex;
   }
 
   .pinboard {
     display: grid;
-    grid-template-columns: repeat(4, 10vw);
+    grid-template-columns: repeat(4, 10fr);
     justify-content: space-around;
     height: max-content;
     width: max-content;
+    justify-self: center;
   }
 }
 

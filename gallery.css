@@ -45,13 +45,15 @@ a {
   font-size: 2vh;
   cursor: url("images/cursor\ \(1\).cur"), pointer;
 }
+
 @media screen and (max-width: 600px) {
   .pinboard {
     display: grid;
-    grid-template-columns: repeat(4, 10vw);
+    grid-template-columns: repeat(4, 10fr);
     justify-content: space-around;
     height: max-content;
     width: max-content;
+    justify-self: center;
   }
 }
 
@@ -76,7 +78,7 @@ p {
 .pinboard {
   justify-content: space-around;
   display: grid;
-  grid-template-columns: repeat(4, 10vw);
+  grid-template-columns: repeat(4, 10fr);
   height: max-content;
   width: max-content;
   justify-self: center;
@@ -110,10 +112,10 @@ div.scrollmenu {
 
 .paperclip {
   z-index: 10;
-  height: 20px;
+  height: auto;
   top: 5%;
-  width: 20vw;
-  animation: moveX 15s linear infinite;
+  width: 50vw;
+  animation: moveX 30s linear infinite;
   position: fixed;
   left: 0;
   object-fit: cover;
