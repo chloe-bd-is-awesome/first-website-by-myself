@@ -51,11 +51,26 @@ a {
 }
 
 img {
-  display: flex;
+  display: block;
   justify-content: center;
   align-items: center;
   height: 50vh;
+  width: auto;
   margin: auto;
+}
+
+@media screen and (max-width: 600px) {
+  img {
+    width: 90vw;
+  }
+
+  .pinboard {
+    display: grid;
+    grid-template-columns: repeat(4, 10vw);
+    justify-content: space-around;
+    height: max-content;
+    width: max-content;
+  }
 }
 
 .anchortext {

@@ -45,6 +45,15 @@ a {
   font-size: 2vh;
   cursor: url("images/cursor\ \(1\).cur"), pointer;
 }
+@media screen and (max-width: 600px) {
+  .pinboard {
+    display: grid;
+    grid-template-columns: repeat(4, 10vw);
+    justify-content: space-around;
+    height: max-content;
+    width: max-content;
+  }
+}
 
 img {
   width: fit-content;

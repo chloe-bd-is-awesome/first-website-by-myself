@@ -157,6 +157,56 @@ video {
   height: auto;
 }
 
+@media screen and (max-width: 600px) {
+  img {
+    height: 50vw;
+  }
+
+  .lod {
+    height: 50vw;
+  }
+
+  .dol {
+    height: 50vw;
+  }
+
+  .new {
+    height: 50vw;
+  }
+
+  .kova {
+    height: 50vw;
+  }
+
+  .id {
+    height: 50vw;
+  }
+
+  .id2 {
+    height: 50vw;
+  }
+
+  .depop {
+    height: 50vw;
+  }
+
+  .lbvid {
+    height: 50vw;
+  }
+
+  .map {
+    height: 50vw;
+  }
+
+  .pinboard {
+    display: grid;
+    grid-template-columns: repeat(4, 10vw);
+    justify-content: space-around;
+    height: max-content;
+    width: max-content;
+  }
+}
+
 div.scrollmenu {
   width: 100%;
   overflow-x: scroll;
