@@ -48,12 +48,7 @@ a {
 
 @media screen and (max-width: 1200px) {
   .pinboard {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    justify-content: space-around;
-    height: max-content;
-    width: 100vw;
-    justify-self: center;
+    grid-template-columns: 1fr;
   }
 }
 
@@ -76,13 +71,12 @@ p {
 }
 
 .pinboard {
-  justify-content: space-around;
   display: grid;
-  grid-template-columns: repeat(4, 10fr);
-  height: max-content;
-  width: max-content;
-  justify-self: center;
-  vertical-align: text-bottom;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+  padding: 0 1rem;
+  overflow-wrap: anywhere;
 }
 
 .card {
