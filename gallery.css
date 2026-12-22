@@ -48,7 +48,7 @@ a {
 
 @media screen and (max-width: 1200px) {
   .pinboard {
-    grid-template-columns: 1fr;
+    display: block;
   }
 }
 
@@ -120,11 +120,4 @@ div.scrollmenu {
   to {
     transform: translateX(500%);
   }
-}
-
-.home {
-  z-index: 20;
-  top: 10%;
-  font-size: 2vh;
-  right: 0px;
 }

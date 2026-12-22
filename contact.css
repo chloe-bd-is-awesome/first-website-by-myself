@@ -69,7 +69,7 @@ img {
   }
 
   .pinboard {
-    grid-template-columns: 1fr;
+    display: block;
   }
 }
 

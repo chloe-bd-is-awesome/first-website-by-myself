@@ -176,13 +176,7 @@ video {
   }
 
   .pinboard {
-    justify-content: space-around;
-    display: grid;
-    grid-template-columns: repeat(4, 10vw);
-    height: max-content;
-    width: max-content;
-    justify-self: center;
-    vertical-align: text-bottom;
+    display: block;
   }
 
   .lod {
