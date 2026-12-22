@@ -232,26 +232,6 @@ video {
     width: auto;
     display: flex;
   }
-
-  div.scrollmenu {
-    width: 100vw;
-    overflow-x: scroll;
-    overflow-y: hidden;
-    white-space: nowrap;
-
-    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
-
-    &::-webkit-scrollbar {
-      height: 12px; /* it's a horizontal scrollbar here */
-    }
-    &::-webkit-scrollbar-track {
-      background: var(--scrollbar-track);
-    }
-    &::-webkit-scrollbar-thumb {
-      background: var(--scrollbar-thumb);
-      border-radius: 6px;
-    }
-  }
 }
 
 div.scrollmenu {
@@ -278,7 +258,7 @@ div.scrollmenu {
   z-index: 10;
   height: 20px;
   top: 5%;
-  width: 20vw;
+  width: 50vw;
   animation: moveX 15s linear infinite;
   position: fixed;
   left: 0;
