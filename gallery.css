@@ -46,7 +46,7 @@ a {
   cursor: url("images/cursor\ \(1\).cur"), pointer;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 1200px) {
   .pinboard {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
