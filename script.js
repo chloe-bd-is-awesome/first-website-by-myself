@@ -45,6 +45,7 @@ document.getElementById("anchor6").style.color = scheme.anchor;
 document.getElementById("anchor7").style.color = scheme.anchor;
 document.getElementById("anchor8").style.color = scheme.anchor;
 document.getElementById("anchor9").style.color = scheme.anchor;
+document.getElementById("anchor10").style.color = scheme.anchor;
 document.getElementById("paragraph").style.color = scheme.paragraph;
 document.getElementById("site-header").style.backgroundColor = scheme.header;
 document.getElementById("site-header").style.color = scheme.bg;
