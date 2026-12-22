@@ -81,12 +81,13 @@ img {
 }
 
 .pinboard {
+  justify-content: space-around;
   display: grid;
-  grid-template-columns: repeat(4, 10fr);
-  gap: 1rem;
-  width: 100%;
-  padding: 0 1rem;
-  overflow-wrap: anywhere;
+  grid-template-columns: repeat(4, 10vw);
+  height: max-content;
+  width: max-content;
+  justify-self: center;
+  vertical-align: text-bottom;
 }
 
 div.scrollmenu {

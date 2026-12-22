@@ -77,10 +77,11 @@ p {
 }
 
 .pinboard {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
   justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(4, 10vw);
   height: max-content;
-  width: 100vw;
+  width: max-content;
   justify-self: center;
+  vertical-align: text-bottom;
 }
