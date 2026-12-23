@@ -37,7 +37,9 @@ h2 {
     height: auto;
     display: flex;
   }
+}
 
+@media screen and (max-width: 440px) {
   .pinboard {
     display: block;
   }

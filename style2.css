@@ -38,10 +38,6 @@ h2 {
     display: flex;
   }
 
-  .pinboard {
-    display: block;
-  }
-
   .lod {
     height: 50vw;
     width: auto;
@@ -94,6 +90,12 @@ h2 {
     height: 50vw;
     width: auto;
     display: flex;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .pinboard {
+    display: block;
   }
 }
 

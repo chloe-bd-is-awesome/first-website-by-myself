@@ -31,17 +31,23 @@ h2 {
   font-size: 1.5vh;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 1200px) {
   img {
-    width: auto;
-    height: 20vh;
-    margin: 0.5%;
+    width: 90vw;
+    height: auto;
+    display: flex;
   }
 
   video {
     width: auto;
     height: 20vh;
     margin: 0.5%;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .pinboard {
+    display: block;
   }
 }
 
