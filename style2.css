@@ -31,74 +31,6 @@ h2 {
   font-size: 1.5vh;
 }
 
-@media screen and (max-width: 1200px) {
-  img {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .lod {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .dol {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .new {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .kova {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .id {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .id2 {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .depop {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .lbvid {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .map {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-}
-
-@media screen and (max-width: 440px) {
-  .pinboard {
-    display: block;
-  }
-}
-
 body {
   background-color: rgb(210, 250, 216);
   margin: 0;
@@ -285,4 +217,78 @@ div.scrollmenu {
 .click-zoom input[type="checkbox"]:checked ~ img {
   transform: scale(2);
   cursor: zoom-out;
+}
+
+@media screen and (max-width: 1200px) {
+  .scrollmenu img {
+    display: inline-block; /* flex would stack them vertically */
+    height: 50vw;
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .pinboard {
+    display: block;
+    width: auto;
+    text-align: center;
+  }
+
+  .pinboard figure {
+    margin: 0.5rem 0;
+  }
+
+  .lod {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .dol {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .new {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .kova {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .id {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .id2 {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .depop {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .lbvid {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .map {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
 }

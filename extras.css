@@ -31,26 +31,6 @@ h2 {
   font-size: 1.5vh;
 }
 
-@media screen and (max-width: 1200px) {
-  img {
-    width: 90vw;
-    height: auto;
-    display: flex;
-  }
-
-  video {
-    width: auto;
-    height: 20vh;
-    margin: 0.5%;
-  }
-}
-
-@media screen and (max-width: 440px) {
-  .pinboard {
-    display: block;
-  }
-}
-
 body {
   margin: 0;
   font-size: 16px;
@@ -141,9 +121,22 @@ div.scrollmenu {
   }
 }
 
-.home {
-  z-index: 20;
-  top: 10%;
-  font-size: 2vh;
-  right: 0px;
+@media screen and (max-width: 1200px) {
+  .scrollmenu img {
+    display: inline-block; /* flex would stack them vertically */
+    height: 50vw;
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .pinboard {
+    display: block;
+    width: auto;
+    text-align: center;
+  }
+
+  .pinboard figure {
+    margin: 0.5rem 0;
+  }
 }

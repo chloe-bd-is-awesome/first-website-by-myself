@@ -31,20 +31,6 @@ h2 {
   font-size: 1.5vh;
 }
 
-@media screen and (max-width: 1200px) {
-  img {
-    width: 90vw;
-    height: auto;
-    display: flex;
-  }
-}
-
-@media screen and (max-width: 440px) {
-  .pinboard {
-    display: block;
-  }
-}
-
 body {
   background-color: rgb(210, 250, 216);
   margin: 0;
@@ -127,5 +113,25 @@ div.scrollmenu {
 @keyframes moveX {
   to {
     transform: translateX(500%);
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .scrollmenu img {
+    display: inline-block; /* flex would stack them vertically */
+    height: 50vw;
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .pinboard {
+    display: block;
+    width: auto;
+    text-align: center;
+  }
+
+  .pinboard figure {
+    margin: 0.5rem 0;
   }
 }
