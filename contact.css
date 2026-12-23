@@ -121,7 +121,7 @@ ANIMATION PAPERCLIP*/
   height: auto;
   top: 5%;
   width: 50vw;
-  animation: moveX 30s linear infinite;
+  animation: moveX 25s linear infinite;
   position: fixed;
   left: 0;
   object-fit: cover;
