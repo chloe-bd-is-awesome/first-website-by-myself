@@ -141,11 +141,11 @@ div.scrollmenu {
   }
 
   img {
-    display: flex;
-    justify-content: center;
+    display: inline-block;
+    justify-self: center;
     align-items: center;
-    height: auto;
-    width: 90vw;
-    margin: auto;
+    height: 19.5vh;
+    width: auto;
+    margin: 1%;
   }
 }

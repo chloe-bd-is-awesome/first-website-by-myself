@@ -114,6 +114,13 @@ video {
   align-items: center;
 }
 
+figure {
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 1em;
+  margin-inline-end: 1em;
+}
+
 .lod {
   display: inline-block;
   width: 26.4vw;
@@ -126,6 +133,12 @@ video {
   height: auto;
 }
 
+.cal {
+  display: inline-block;
+  width: 26.4vw;
+  height: auto;
+}
+
 .new {
   display: inline-block;
   width: 35vw;
@@ -133,6 +146,12 @@ video {
 }
 
 .kova {
+  display: inline-block;
+  width: 60vw;
+  height: auto;
+}
+
+.kova2 {
   display: inline-block;
   width: 30.4vw;
   height: auto;
@@ -158,14 +177,36 @@ video {
 
 .lbvid {
   display: inline-block;
-  width: 47vw;
-  height: auto;
+  width: auto;
+  height: 50vh;
 }
 
 .map {
   display: inline-block;
-  width: 30vw;
+  width: auto;
+  height: 60vh;
+}
+
+.stop {
+  display: inline-block;
+  width: 26.4vw;
   height: auto;
+}
+
+.sando {
+  display: inline-block;
+  width: 26.4vw;
+  height: auto;
+}
+
+.yt {
+  width: 1048px;
+  height: 590px;
+}
+
+.yt2 {
+  width: 1048px;
+  height: 590px;
 }
 
 div.scrollmenu {
@@ -219,11 +260,12 @@ div.scrollmenu {
   cursor: zoom-out;
 }
 
-@media screen and (max-width: 1200px) {
+@media screen and (min-device-width: 601px) and (max-width: 1200px) {
   .scrollmenu img {
     display: inline-block; /* flex would stack them vertically */
     height: 50vw;
     width: auto;
+    margin: 1%;
   }
 }
 
@@ -247,57 +289,134 @@ div.scrollmenu {
     margin: auto;
   }
 
+  .pinboard2 {
+    justify-content: space-around;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 1fr;
+    height: auto;
+    width: max-content;
+    margin: 0%;
+    justify-self: center;
+  }
+
+  .yt {
+    width: 350px;
+    height: 205px;
+    justify-self: center;
+    margin-right: 0%;
+  }
+
+  .yt2 {
+    width: 350px;
+    height: 205px;
+    justify-self: center;
+    margin-left: -30%;
+  }
+
   .lod {
-    height: 50vw;
-    width: auto;
+    height: auto;
+    width: 90vw;
     display: flex;
+    margin: 1%;
+    justify-self: center;
   }
 
   .dol {
-    height: 50vw;
-    width: auto;
+    height: auto;
+    width: 90vw;
     display: flex;
+    margin: 1%;
+    justify-self: center;
+  }
+
+  .cal {
+    display: inline-block;
+    width: 90vw;
+    height: auto;
+    justify-self: center;
+    margin: 1%;
+  }
+
+  .cal2 {
+    display: inline-block;
+    width: 40vw;
+    height: auto;
+    justify-self: center;
+    margin: 1%;
   }
 
   .new {
-    height: 50vw;
+    height: 60vh;
     width: auto;
-    display: flex;
+    display: inline-block;
+    margin: 1%;
   }
 
   .kova {
-    height: 50vw;
-    width: auto;
+    height: auto;
+    width: 97vw;
     display: flex;
+    margin: 1%;
+    justify-self: center;
+  }
+
+  .kova2 {
+    height: auto;
+    width: 97vw;
+    display: flex;
+    margin: 1%;
+    justify-self: center;
   }
 
   .id {
-    height: 50vw;
+    height: 20vw;
     width: auto;
     display: flex;
+    margin: 1%;
+    justify-self: center;
   }
 
   .id2 {
-    height: 50vw;
+    height: 20vw;
     width: auto;
     display: flex;
+    margin: 1%;
+    justify-self: center;
   }
 
   .depop {
     height: 50vw;
     width: auto;
-    display: flex;
+    display: inline-block;
+    margin: 1%;
+  }
+
+  .stop {
+    height: 35vw;
+    width: auto;
+    display: inline-block;
+    margin: 1%;
+  }
+
+  .sando {
+    height: 50vw;
+    width: auto;
+    display: inline-block;
+    margin: 1%;
   }
 
   .lbvid {
     height: 50vw;
     width: auto;
-    display: flex;
+    display: inline-block;
+    margin: 1%;
   }
 
   .map {
-    height: 50vw;
+    height: 40vh;
     width: auto;
-    display: flex;
+    display: inline-block;
+    margin: 1%;
   }
 }

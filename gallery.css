@@ -119,8 +119,9 @@ div.scrollmenu {
 @media screen and (max-width: 1200px) {
   .scrollmenu img {
     display: inline-block; /* flex would stack them vertically */
-    height: 50vw;
+    height: 45vh;
     width: auto;
+    margin: 1%;
   }
 }
 
