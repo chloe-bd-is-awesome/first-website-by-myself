@@ -31,6 +31,18 @@ h2 {
   font-size: 1.5vh;
 }
 
+@media screen and (max-width: 1200px) {
+  img {
+    width: 90vw;
+    height: auto;
+    display: flex;
+  }
+
+  .pinboard {
+    display: block;
+  }
+}
+
 body {
   background-color: rgb(210, 250, 216);
   height: 100vh;
@@ -57,18 +69,6 @@ img {
   height: 50vh;
   width: auto;
   margin: auto;
-}
-
-@media screen and (max-width: 1200px) {
-  img {
-    width: 90vw;
-    height: auto;
-    display: flex;
-  }
-
-  .pinboard {
-    display: block;
-  }
 }
 
 .anchortext {

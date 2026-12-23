@@ -31,6 +31,12 @@ h2 {
   font-size: 1.5vh;
 }
 
+@media screen and (max-width: 1200px) {
+  .pinboard {
+    display: block;
+  }
+}
+
 body {
   background-color: rgb(210, 250, 216);
   margin: 0;
@@ -44,12 +50,6 @@ a {
   margin: 0rem;
   font-size: 2vh;
   cursor: url("images/cursor\ \(1\).cur"), pointer;
-}
-
-@media screen and (max-width: 1200px) {
-  .pinboard {
-    display: block;
-  }
 }
 
 img {

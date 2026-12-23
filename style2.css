@@ -31,6 +31,72 @@ h2 {
   font-size: 1.5vh;
 }
 
+@media screen and (max-width: 1200px) {
+  img {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .pinboard {
+    display: block;
+  }
+
+  .lod {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .dol {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .new {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .kova {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .id {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .id2 {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .depop {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .lbvid {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+
+  .map {
+    height: 50vw;
+    width: auto;
+    display: flex;
+  }
+}
+
 body {
   background-color: rgb(210, 250, 216);
   margin: 0;
@@ -166,72 +232,6 @@ video {
   display: inline-block;
   width: 30vw;
   height: auto;
-}
-
-@media screen and (max-width: 1200px) {
-  img {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .pinboard {
-    display: block;
-  }
-
-  .lod {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .dol {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .new {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .kova {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .id {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .id2 {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .depop {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .lbvid {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
-
-  .map {
-    height: 50vw;
-    width: auto;
-    display: flex;
-  }
 }
 
 div.scrollmenu {
