@@ -92,4 +92,13 @@ p {
   .pinboard figure {
     margin: 0.5rem 0;
   }
+
+  img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 90vw;
+    margin: auto;
+  }
 }
