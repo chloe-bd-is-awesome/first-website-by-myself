@@ -141,8 +141,8 @@ figure {
 
 .new {
   display: inline-block;
-  width: 35vw;
-  height: auto;
+  width: auto;
+  height: 90vh;
 }
 
 .kova {
