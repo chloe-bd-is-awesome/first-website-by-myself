@@ -116,40 +116,42 @@ div.scrollmenu {
   }
 }
 
-@media screen and (max-width: 1200px) {@media screen and (min-width: 601px) and (max-width: 1200px) {
+@media screen and (max-width: 1200px) {
+  @media screen and (min-width: 601px) and (max-width: 1200px) {
     .scrollmenu img {
-    display: inline-block; /* flex would stack them vertically */
-    height: 45vh;
-    width: auto;
-    margin: 1%;
+      display: inline-block; /* flex would stack them vertically */
+      height: 45vh;
+      width: auto;
+      margin: 1%;
+    }
+
+    p {
+      font-size: 8pt;
+    }
+
+    a {
+      font-size: 8pt;
+    }
   }
 
-  p {
-    font-size: 8pt;
-  }
+  @media screen and (max-width: 600px) {
+    .pinboard {
+      display: block;
+      width: auto;
+      text-align: center;
+    }
 
-  a {
-    font-size: 8pt;
-  }
-}
+    .pinboard figure {
+      margin: 0.5rem 0;
+    }
 
-@media screen and (max-width: 600px) {
-  .pinboard {
-    display: block;
-    width: auto;
-    text-align: center;
-  }
-
-  .pinboard figure {
-    margin: 0.5rem 0;
-  }
-
-  img {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 30vh;
-    width: auto;
-    margin: 1%;
+    img {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 30vh;
+      width: auto;
+      margin: 1%;
+    }
   }
 }
