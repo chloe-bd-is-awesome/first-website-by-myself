@@ -149,12 +149,12 @@ div.scrollmenu {
 
 .focus {
   position: fixed;
-  top: 50%;
+  top: 51%;
   left: 50%;
   transform: translate(-42%, -48%);
   margin: 0;
   width: max-content;
-  height: 90vh;
+  height: 89vh;
   text-align: center;
 }
 

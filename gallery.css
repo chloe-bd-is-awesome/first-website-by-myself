@@ -148,8 +148,8 @@ div.scrollmenu {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: auto;
-    width: 90vw;
-    margin: auto;
+    height: 30vh;
+    width: auto;
+    margin: 1%;
   }
 }
