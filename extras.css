@@ -176,11 +176,78 @@ div.scrollmenu {
   object-fit: contain; /* stops the image stretching */
 }
 
-@media screen and (max-width: 1200px) {
+@media screen and (min-width: 601px) and (max-width: 1200px) {
+  p {
+    font-size: 8pt;
+    width: 30vw;
+    margin-top: -3%;
+    float: right;
+    margin-right: 12vw;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
   .scrollmenu img {
     display: inline-block; /* flex would stack them vertically */
     height: 50vw;
     width: auto;
+  }
+
+  .gallery {
+    margin: 1%;
+    float: left;
+    width: 8vw;
+  }
+
+  .gallery img:hover {
+    margin-left: 10%;
+    cursor: url("images/cursor\ \(1\).cur"), zoom-in;
+  }
+
+  .gallery video:hover {
+    margin-left: 10%;
+    cursor: url("images/cursor\ \(1\).cur"), zoom-in;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: auto;
+  }
+
+  .gallery video {
+    width: 100%;
+    height: 100%;
+  }
+
+  .focus {
+    position: fixed;
+    top: 50%;
+    left: 52%;
+    transform: translate(-46%, -48%);
+    margin: 0;
+    width: max-content;
+    height: 85vh;
+    text-align: center;
+  }
+
+  .focus img {
+    display: block;
+    margin: 0 auto;
+    height: 100%;
+    width: auto;
+    max-width: 75vw;
+    object-fit: contain; /* stops the image stretching */
+  }
+
+  .focus video {
+    display: block;
+    margin: 0 auto;
+    height: 100%;
+    width: auto;
+    max-width: 95vw;
+    object-fit: contain; /* stops the image stretching */
   }
 }
 

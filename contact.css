@@ -133,11 +133,22 @@ ANIMATION PAPERCLIP*/
   }
 }
 
-@media screen and (max-width: 1200px) {
-  .scrollmenu img {
-    display: inline-block; /* flex would stack them vertically */
-    height: 50vw;
-    width: auto;
+@media screen and (min-width: 601px) and (max-width: 1200px) {
+  img {
+    float: left; /* flex would stack them vertically */
+    height: auto;
+    width: 36vw;
+    margin-left: 10%;
+  }
+
+  .socials {
+    margin-top: 2%;
+    float: right;
+    margin-right: 28vw;
+  }
+
+  a {
+    font-size: 8pt;
   }
 }
 
