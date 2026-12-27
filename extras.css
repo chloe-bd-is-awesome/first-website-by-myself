@@ -85,15 +85,15 @@ p {
 }
 
 div.scrollmenu {
-  width: 100%;
-  overflow-x: scroll;
-  overflow-y: hidden;
-  white-space: nowrap;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  /* white-space: nowrap; */
 
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 
   &::-webkit-scrollbar {
-    height: 12px; /* it's a horizontal scrollbar here */
+    width: 12px; /* it's a horizontal scrollbar here */
   }
   &::-webkit-scrollbar-track {
     background: var(--scrollbar-track);
@@ -119,6 +119,61 @@ div.scrollmenu {
   to {
     transform: translateX(500%);
   }
+}
+
+.gallery {
+  margin: 1%;
+  float: left;
+  width: 10vw;
+}
+
+.gallery img:hover {
+  margin-left: 10%;
+  cursor: url("images/cursor\ \(1\).cur"), zoom-in;
+}
+
+.gallery video:hover {
+  margin-left: 10%;
+  cursor: url("images/cursor\ \(1\).cur"), zoom-in;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+.gallery video {
+  width: 100%;
+  height: auto;
+}
+
+.focus {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-42%, -48%);
+  margin: 0;
+  width: max-content;
+  height: 90vh;
+  text-align: center;
+}
+
+.focus img {
+  display: block;
+  margin: 0 auto;
+  height: 100%;
+  width: auto;
+  max-width: 95vw;
+  object-fit: contain; /* stops the image stretching */
+}
+
+.focus video {
+  display: block;
+  margin: 0 auto;
+  height: 100%;
+  width: auto;
+  max-width: 95vw;
+  object-fit: contain; /* stops the image stretching */
 }
 
 @media screen and (max-width: 1200px) {
@@ -147,5 +202,60 @@ div.scrollmenu {
     height: 19.5vh;
     width: auto;
     margin: 1%;
+  }
+
+  .gallery {
+    margin: 1%;
+    float: left;
+    width: 15vw;
+  }
+
+  .gallery img:hover {
+    margin-left: 10%;
+    cursor: url("images/cursor\ \(1\).cur"), zoom-in;
+  }
+
+  .gallery video:hover {
+    margin-left: 10%;
+    cursor: url("images/cursor\ \(1\).cur"), zoom-in;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: auto;
+  }
+
+  .gallery video {
+    width: 100%;
+    height: 100%;
+  }
+
+  .focus {
+    position: fixed;
+    top: 50%;
+    left: 52%;
+    transform: translate(-42%, -48%);
+    margin: 0;
+    width: max-content;
+    height: 50vh;
+    text-align: center;
+  }
+
+  .focus img {
+    display: block;
+    margin: 0 auto;
+    height: 100%;
+    width: auto;
+    max-width: 75vw;
+    object-fit: contain; /* stops the image stretching */
+  }
+
+  .focus video {
+    display: block;
+    margin: 0 auto;
+    height: 100%;
+    width: auto;
+    max-width: 95vw;
+    object-fit: contain; /* stops the image stretching */
   }
 }

@@ -59,3 +59,39 @@ document.documentElement.style.setProperty(
   "--scrollbar-track",
   scheme.scrollbarTrack,
 );
+
+window.onload = function () {
+  var imgs = document.getElementsByTagName("img");
+  for (var i = 0; i < imgs.length; i++) {
+    var img = imgs[i];
+    img.onclick = function () {
+      newSrc = this.src; //this = reference to image that fired onclick
+      focus = document.getElementById("focus");
+      focus.src = newSrc; //no quotes for variable references!
+    };
+  }
+};
+
+document.querySelectorAll(".gallery img, .gallery video").forEach((item) => {
+  item.addEventListener("click", (event) => {
+    event.stopPropagation(); // stops this click closing the new view
+    document.querySelector(".focus")?.remove();
+
+    const view = document.createElement("div");
+    view.className = "focus";
+
+    const big = item.cloneNode(); // true = copy the <source> tags too
+    if (big.tagName === "VIDEO") {
+      big.controls = true;
+      big.muted = false;
+    }
+
+    view.append(big);
+    document.body.append(view);
+
+    if (big.tagName === "VIDEO") {
+      big.playsInline = true;
+      big.play().catch((error) => console.log(error));
+    }
+  });
+});
