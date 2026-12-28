@@ -80,9 +80,50 @@ p {
     height: 50vw;
     width: auto;
   }
+
+  p {
+    font-size: 8pt;
+    width: 30vw;
+    margin-top: -3%;
+    float: right;
+    margin-right: 12vw;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
+  h1 {
+    font-size: 10pt;
+  }
+
+  h2 {
+    font-size: 8pt;
+    height: 2%;
+  }
 }
 
 @media screen and (max-width: 600px) {
+  h1 {
+    font-size: 10pt;
+  }
+
+  h2 {
+    font-size: 8pt;
+  }
+
+  p {
+    font-size: 8pt;
+    width: 30vw;
+    margin-top: -3%;
+    float: right;
+    margin-right: 12vw;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
   .pinboard {
     display: block;
     width: auto;

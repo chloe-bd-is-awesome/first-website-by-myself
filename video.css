@@ -120,3 +120,66 @@ div.scrollmenu {
     transform: translateX(500%);
   }
 }
+
+@media screen and (min-width: 600px) and (max-width: 1200px) {
+  p {
+    font-size: 8pt;
+    width: 30vw;
+    margin-top: -3%;
+    float: right;
+    margin-right: 12vw;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
+  h1 {
+    font-size: 10pt;
+  }
+
+  h2 {
+    font-size: 8pt;
+    height: 2%;
+  }
+
+  video {
+    width: 50vw;
+    height: auto;
+    justify-content: space-around;
+  }
+
+  div.scrollmenu {
+    display: block; /* flex would stack them vertically */
+    height: 35vw;
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  div.scrollmenu {
+    display: block; /* flex would stack them vertically */
+    height: 65vw;
+    width: auto;
+  }
+
+  p {
+    font-size: 8pt;
+    width: 30vw;
+    margin-top: -3%;
+    float: right;
+    margin-right: 12vw;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
+  h1 {
+    font-size: 10pt;
+  }
+
+  h2 {
+    font-size: 8pt;
+  }
+}

@@ -31,6 +31,16 @@ h2 {
   font-size: 1.5vh;
 }
 
+h3 {
+  font-family: "Times New Roman", Times, serif;
+  height: fit-content;
+  margin: 0%;
+  margin-left: 1%;
+  letter-spacing: 0.5px;
+  vertical-align: text-bottom;
+  font-size: 2vh;
+}
+
 body {
   background-color: rgb(255, 255, 255);
   margin: 0;
@@ -56,6 +66,13 @@ img {
 
 p {
   margin-left: 1%;
+}
+
+p1 {
+  display: block;
+  margin-left: 1%;
+  margin-top: 1%;
+  width: 98%;
 }
 
 video {
@@ -246,30 +263,114 @@ div.scrollmenu {
   }
 }
 
-.click-zoom input[type="checkbox"] {
-  display: none;
-}
-
-.click-zoom img {
-  transition: transform 0.25s ease;
-  cursor: zoom-in;
-}
-
-.click-zoom input[type="checkbox"]:checked ~ img {
-  transform: scale(2);
-  cursor: zoom-out;
-}
-
 @media screen and (min-device-width: 601px) and (max-width: 1200px) {
   .scrollmenu img {
     display: inline-block; /* flex would stack them vertically */
-    height: 50vw;
+    height: 40vw;
     width: auto;
     margin: 1%;
+  }
+
+  .paperclip {
+    margin-top: 1%;
+  }
+
+  .scrollmenu {
+    width: 123%;
+  }
+
+  .yt {
+    width: 350px;
+    height: 205px;
+    justify-self: center;
+    margin-right: 0%;
+    margin-bottom: -10%;
+  }
+
+  .yt2 {
+    width: 350px;
+    height: 205px;
+    justify-self: center;
+    margin-left: -14%;
+    margin-bottom: -10%;
+  }
+
+  .scrollmenu video {
+    display: inline-block; /* flex would stack them vertically */
+    object-fit: cover;
+    height: 40vw;
+    width: auto;
+    margin: 1%;
+  }
+
+  p1 {
+    display: block;
+    text-align: center;
+    font-size: 8pt;
+    width: 36vw;
+    justify-self: center;
+    margin-top: 1%;
+  }
+
+  p {
+    font-size: 8pt;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
+  h1 {
+    font-size: 10pt;
+  }
+
+  h2 {
+    font-size: 8pt;
+    height: 2%;
+  }
+
+  h3 {
+    font-size: 8pt;
+    text-align: center;
   }
 }
 
 @media screen and (max-width: 600px) {
+  h1 {
+    font-size: 10pt;
+  }
+
+  h2 {
+    font-size: 8pt;
+  }
+
+  h3 {
+    font-size: 10pt;
+    text-align: center;
+  }
+
+  .paperclip {
+    margin-top: -3%;
+    animation: moveX 15s linear infinite;
+  }
+
+  p1 {
+    display: block;
+    text-align: center;
+    font-size: 8pt;
+    width: 82vw;
+    justify-self: center;
+    margin: 2%;
+  }
+
+  p {
+    font-size: 8pt;
+  }
+
+  a {
+    font-size: 8pt;
+  }
+
   .pinboard {
     display: block;
     width: auto;
