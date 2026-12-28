@@ -18,7 +18,7 @@ h1 {
   margin-left: 1%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 2vh;
+  font-size: 14px;
 }
 
 h2 {
@@ -28,7 +28,7 @@ h2 {
   margin-left: 1%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 1.5vh;
+  font-size: 10px;
 }
 
 h3 {
@@ -38,7 +38,7 @@ h3 {
   margin-left: 1%;
   letter-spacing: 0.5px;
   vertical-align: text-bottom;
-  font-size: 2vh;
+  font-size: 14px;
 }
 
 body {
@@ -52,7 +52,7 @@ body {
 a {
   font-family: "Times New Roman", Times, serif;
   margin: 0rem;
-  font-size: 2vh;
+  font-size: 14px;
   cursor: url("images/cursor\ \(1\).cur"), pointer;
 }
 
@@ -66,6 +66,7 @@ img {
 
 p {
   margin-left: 1%;
+  font-size: 14px;
 }
 
 p1 {

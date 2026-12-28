@@ -18,7 +18,7 @@ h1 {
   margin-left: 1%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 2vh;
+  font-size: 14px;
 }
 
 h2 {
@@ -28,7 +28,7 @@ h2 {
   margin-left: 1%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 1.5vh;
+  font-size: 10px;
 }
 
 body {
@@ -41,7 +41,7 @@ body {
 a {
   font-family: "Times New Roman", Times, serif;
   margin: 0rem;
-  font-size: 2vh;
+  font-size: 14px;
   cursor: url("images/cursor\ \(1\).cur"), pointer;
 }
 
@@ -59,6 +59,7 @@ video {
 
 p {
   text-align: center;
+  font-size: 14px;
 }
 
 .text-swap:hover .default-text {
@@ -342,7 +343,7 @@ div.scrollmenu {
     transform: translate(-42%, -48%);
     margin: 0;
     width: max-content;
-    height: 50vh;
+    height: 40vh;
     text-align: center;
   }
 

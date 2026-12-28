@@ -18,7 +18,7 @@ h1 {
   margin-left: 1%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 2vh;
+  font-size: 14px;
 }
 
 h2 {
@@ -28,7 +28,7 @@ h2 {
   margin-left: 1%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 1.5vh;
+  font-size: 10px;
 }
 
 body {
@@ -42,12 +42,13 @@ body {
 p {
   text-align: center;
   margin: 2%;
+  font-size: 14px;
 }
 
 a {
   font-family: "Times New Roman", Times, serif;
   /* margin: 0rem; */
-  font-size: 2vh;
+  font-size: 14px;
   cursor: url("images/cursor\ \(1\).cur"), pointer;
 }
 
@@ -129,6 +130,15 @@ ANIMATION PAPERCLIP*/
     height: auto;
     width: 30vw;
     margin-left: 10%;
+  }
+
+  .pinboard {
+    display: grid;
+    grid-template-columns: repeat(4, 10vw);
+    height: max-content;
+    width: max-content;
+    justify-self: center;
+    vertical-align: text-bottom;
   }
 
   p {
