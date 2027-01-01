@@ -87,6 +87,7 @@ p {
 
 div.scrollmenu {
   height: 100%;
+  width: 100%;
   overflow-x: hidden;
   overflow-y: scroll;
   /* white-space: nowrap; */
