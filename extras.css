@@ -243,7 +243,7 @@ div.scrollmenu {
     margin: 0 auto;
     height: 100%;
     width: auto;
-    max-width: 75vw;
+    max-width: 50vw;
     object-fit: contain; /* stops the image stretching */
   }
 
@@ -252,7 +252,7 @@ div.scrollmenu {
     margin: 0 auto;
     height: 100%;
     width: auto;
-    max-width: 95vw;
+    max-width: 50vw;
     object-fit: contain; /* stops the image stretching */
   }
 
