@@ -26,9 +26,10 @@ h2 {
   height: 2vh;
   margin: 0%;
   margin-left: 1%;
+  margin-bottom: 0.2%;
   letter-spacing: 1px;
   vertical-align: text-bottom;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 body {
